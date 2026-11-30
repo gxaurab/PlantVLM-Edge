@@ -29,7 +29,7 @@ from tqdm import tqdm
 from transformers import AutoProcessor, Qwen3VLForConditionalGeneration
 from qwen_vl_utils import process_vision_info
 
-from src.dataset import load_qa_table, build_messages
+from dataset import load_qa_table, build_messages
 
 PIXELS_PER_TOKEN = 32 * 32
 

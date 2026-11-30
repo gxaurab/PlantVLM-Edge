@@ -26,7 +26,7 @@ from transformers import (
     TrainingArguments,
 )
 
-from src.dataset_llava import load_qa_table, PlantVQADataset, LlavaCollator
+from analysis.dataset_llava import load_qa_table, PlantVQADataset, LlavaCollator
 
 
 def load_cfg(path):

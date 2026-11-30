@@ -1,0 +1,11 @@
+{
+  "rows": 15082,
+  "bleu4": 66.00144640780645,
+  "rougeL": 78.18746605873925,
+  "token_f1": 79.50315684725891,
+  "exact_match": 33.72894841532953,
+  "bertscore_f1": 96.57455022296165,
+  "mean_generated_tokens": 38.31772974406577,
+  "max_token_stops": 0,
+  "assistant_marker_trims": 0
+}

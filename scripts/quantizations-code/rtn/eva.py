@@ -40,7 +40,7 @@ import sys, os
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, PROJECT_ROOT)
 
-from src.dataset import load_qa_table, build_messages
+from scripts.dataset import load_qa_table, build_messages
 
 PIXELS_PER_TOKEN = 32 * 32
 

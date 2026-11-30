@@ -24,7 +24,7 @@ from transformers import (
     TrainingArguments,
 )
 
-from src.dataset import load_qa_table, PlantVQADataset, QwenVLCollator
+from scripts.dataset import load_qa_table, PlantVQADataset, QwenVLCollator
 
 # Qwen3-VL: patch_size 16 x spatial_merge 2 -> one vision token per 32x32 px.
 # So `factor` in the config IS the vision-token count.

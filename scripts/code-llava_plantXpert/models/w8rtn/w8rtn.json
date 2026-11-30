@@ -1,0 +1,83 @@
+[
+  {
+    "question_category": "Causal Reasoning",
+    "rows": 2180,
+    "bleu4": 58.2699219484861,
+    "rougeL": 65.70983955222182,
+    "token_f1": 68.68378855131206,
+    "exact_match": 11.559633027522937,
+    "bertscore_f1": 94.76971685777016
+  },
+  {
+    "question_category": "Comprehensive Description",
+    "rows": 1767,
+    "bleu4": 58.26712799848982,
+    "rougeL": 63.80167388904018,
+    "token_f1": 65.41015519016136,
+    "exact_match": 11.658177702320318,
+    "bertscore_f1": 94.63912312324666
+  },
+  {
+    "question_category": "Counterfactual Reasoning",
+    "rows": 1202,
+    "bleu4": 66.70383302323131,
+    "rougeL": 74.5198415076553,
+    "token_f1": 78.09591541565271,
+    "exact_match": 8.48585690515807,
+    "bertscore_f1": 96.16749947241658
+  },
+  {
+    "question_category": "Detailed Verification",
+    "rows": 1689,
+    "bleu4": 64.4445634168489,
+    "rougeL": 80.37875823036457,
+    "token_f1": 82.28131677830692,
+    "exact_match": 17.525162818235643,
+    "bertscore_f1": 96.92412498478639
+  },
+  {
+    "question_category": "Existence & Sanity Check",
+    "rows": 72,
+    "bleu4": 100.00000000000004,
+    "rougeL": 100.0,
+    "token_f1": 100.0,
+    "exact_match": 100.0,
+    "bertscore_f1": 100.00003157721625
+  },
+  {
+    "question_category": "General Health Assessment",
+    "rows": 1337,
+    "bleu4": 94.88552928313031,
+    "rougeL": 97.28895408140802,
+    "token_f1": 97.48711522713758,
+    "exact_match": 90.87509349289454,
+    "bertscore_f1": 99.76977110515358
+  },
+  {
+    "question_category": "Plant Species Identification",
+    "rows": 2147,
+    "bleu4": 21.67484352583456,
+    "rougeL": 89.4211861784395,
+    "token_f1": 89.38249554822582,
+    "exact_match": 82.11457848160224,
+    "bertscore_f1": 97.48220427912449
+  },
+  {
+    "question_category": "Specific Disease Identification",
+    "rows": 3972,
+    "bleu4": 69.9232111353732,
+    "rougeL": 77.07414814890977,
+    "token_f1": 77.54806108568063,
+    "exact_match": 22.079556898288015,
+    "bertscore_f1": 96.39069759833728
+  },
+  {
+    "question_category": "Visual Attribute Grounding",
+    "rows": 716,
+    "bleu4": 69.36176308959581,
+    "rougeL": 86.98728687794247,
+    "token_f1": 88.31546804449233,
+    "exact_match": 42.31843575418994,
+    "bertscore_f1": 98.6961041562384
+  }
+]
