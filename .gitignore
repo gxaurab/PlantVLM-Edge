@@ -1,3 +1,4 @@
+
 # Images
 *.jpg
 *.jpeg
@@ -28,20 +29,21 @@ pre-Image.png
 
 # Data
 data/__pycache__/
+DATA/
 
-#large logs, outputs & results
+# Outputs and results
 outputs/
 evaluation-results/
 Plant_QWEN_METRICS_CATEGORY/
 INSECT/
 
-# Models & Large Checkpoints
+# Models and large checkpoints
 llava_plantXpert/models/
 code-llava_plantXpert/models/
 1SMOOTH_QUANT/
 AWQ/
 
-# Logs & SLURM outputs
+# Logs and SLURM outputs
 *.err
 *.out
 *.log
@@ -49,6 +51,8 @@ AWQ/
 # Python
 __pycache__/
 *.pyc
+
+# Virtual environments
 .venv/
 venv/
 
@@ -61,6 +65,3 @@ eval.py
 mergeandverifyqwen.py
 mergeqwen.bash
 tran.py
-
-DATA/
-# assets/
