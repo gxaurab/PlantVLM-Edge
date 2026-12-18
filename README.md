@@ -5,7 +5,7 @@
 <!-- Paper, arXiv and citation links will be added after publication. -->
 
 <p align="center">
-  <img src="./assets/pic.png" alt="Context and scope of PlantVLM-Edge" width="90%">
+  <img src="assets/pic.png" alt="Context and scope of PlantVLM-Edge" width="60%">
 </p>
 ---
 
