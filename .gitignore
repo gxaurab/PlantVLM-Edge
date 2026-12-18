@@ -29,7 +29,7 @@ pre-Image.png
 # Data
 data/__pycache__/
 
-# Outputs & Results
+#large logs, outputs & results
 outputs/
 evaluation-results/
 Plant_QWEN_METRICS_CATEGORY/
@@ -61,3 +61,5 @@ eval.py
 mergeandverifyqwen.py
 mergeqwen.bash
 tran.py
+
+DATA/
