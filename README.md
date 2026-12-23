@@ -52,10 +52,10 @@ The images themselves are **not redistributed**: download them from the original
 
 ### Original datasets
 
-| Dataset | Reference | Access |  
-|---|---|---|---|
-| PlantExpertVQA | Sakib et al., *Scientific Data* 13, 1161 (2026) | `<https://huggingface.co/datasets/SyedNazmusSakib/PlantExpertVQA>` | 
-| IP-VQA | Jin et al., *Companion Proc. ACM Web Conference* (2025) | `<https://drive.google.com/drive/folders/1ZW3hrLp-ByK1zTy9Uv31m11moXOQ5i-M>` | 
+| Dataset | Reference | Access |
+|---|---|---|
+| PlantExpertVQA | Sakib et al., *Scientific Data* 13, 1161 (2026) | [Hugging Face](https://huggingface.co/datasets/SyedNazmusSakib/PlantExpertVQA) |
+| IP-VQA | Jin et al., *Companion Proc. ACM Web Conference* (2025) | [Google Drive](https://drive.google.com/drive/folders/1ZW3hrLp-ByK1zTy9Uv31m11moXOQ5i-M) |
 
 Please cite the original datasets if you use these splits.
 
