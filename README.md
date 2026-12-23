@@ -1,12 +1,13 @@
 # PlantVLM-Edge
 
-**Agricultural domain adaptation and post-training quantization of vision-language models for offline crop health assessment on edge hardware**
+**Domain-adapted and quantized vision-language models for offline crop health assessment on edge devices**
 
 <!-- Paper, arXiv and citation links will be added after publication. -->
 
 <p align="center">
-  <img src="assets/pic.png" alt="Context and scope of PlantVLM-Edge" width="60%">
+  <img src="assets/pic.png" alt="Intended use scenario and research context" width="75%">
 </p>
+<p align="center"><em>Intended use scenario: a user asks a question about a crop image from a phone or laptop; a domain-adapted, quantized vision-language model answers on an NVIDIA Jetson AGX Orin over a local network, without an internet connection.</em></p>
 ---
 
 ## Overview
@@ -15,13 +16,14 @@ PlantVLM-Edge adapts general-purpose vision-language models (VLMs) to answer ope
 
 The study uses two backbones (Qwen3-VL-2B and LLaVA-1.5-7B), four quantization configurations (W8A16-RTN, W8A8-SmoothQuant, W4A16-RTN and W4A16-AWQ) and two public benchmarks (PlantExpertVQA and IP-VQA).
 
-> **Scope.** Answer quality is measured by agreement with the benchmark reference answers on image-disjoint test splits. The system was tested locally in a controlled setup; it has not yet been evaluated with growers or on field images.
+> **Scope.** Answer quality is measured by agreement with the benchmark reference answers. The system was tested locally in a controlled setup; it has not been evaluated with growers or on field images.
 
 ---
 
 ## Data
 
-This repository releases the **exact subsets and image-disjoint splits** used in the paper, so that every result can be reproduced on the same questions. The images themselves are **not redistributed**: download them from the original datasets (links below) and match them using the identifiers in our CSV files. See [`data/README.md`](data/README.md) for the file format.
+We release the **identifiers of every image and question-answer pair** used for this experiment, so that all results can be reproduced on the same data. 
+The images themselves are **not redistributed**: download them from the original datasets (links below) and match them using the identifiers in our CSV files. See [`data/README.md`](data/README.md) for the file format.
 
 ### PlantExpertVQA (plant diseases)
 
@@ -88,6 +90,7 @@ vllm serve gxaurab/PlantVLM-Edge-RTN-W8A16 --max-model-len 2048
 | `scripts/scripts_llava/` | LLaVA-1.5 fine-tuning, merging, quantization and per-configuration metrics |
 | `scripts/eval_scripts/` | Answer-quality evaluation of quantized models |
 | `scripts/merge_scripts/` | Merging LoRA adapters into the base model |
+| `scripts/eda_data/` | Basic Exploratory Data Analysis performed in the data |
 | `scripts/jetson/` | Latency benchmark (TTFT, inter-token latency, end-to-end) on the Jetson |
 
 <details>
@@ -106,9 +109,11 @@ plant-expert-vlm/
 │   │   ├── val/val.csv
 │   │   └── test/test.csv
 │   └── plantExpert-VQA/
-│       ├── train/train.csv
-│       ├── val/val.csv
-│       └── test/test.csv
+│   |   ├── train/train.csv
+│   |   ├── val/val.csv
+│   |   └── test/test.csv
+|   └──eda_data
+|      |──eda.py
 ├── scripts/
 │   ├── scripts_qwen/      # train/, awq/, rtn/, int8 and w8a16 quantization
 │   ├── scripts_llava/     # scripts/ and models-llava-plantExpert/ (metrics per configuration)
